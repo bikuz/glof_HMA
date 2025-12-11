@@ -110,7 +110,7 @@ let showReportEventModal = $state(false);
 						Data information is available at 
 						<a href="https://rds.icimod.org/Home/DataDetail?metadataId=1973283" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-700 underline">ICIMOD Regional Database System</a>, and a detailed description of the dataset is available 
 						<a href="https://essd.copernicus.org/articles/15/3941/2023/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-700 underline">here</a>.
-						<span class="block mt-1">The events are reported from <strong class="font-semibold">1833</strong> (with <strong class="font-semibold">4 historical events</strong> before that date) to <strong class="font-semibold">2023</strong>. 
+						<span class="block mt-1">The events are reported from <strong class="font-semibold">1833</strong> (with <strong class="font-semibold">4 historical events</strong> before that date) to <strong class="font-semibold">2025</strong>. 
 						<span class="block mt-1"> <strong class="font-semibold">181 events</strong> have uncertain occurrence years and are <strong class="font-semibold">excluded</strong> from the map and chart visualizations.</span></span>
 						<span class="block mt-1 text-gray-600">ICIMOD or its partners cannot be held liable with respect to the dataset.</span>
 					</p>
